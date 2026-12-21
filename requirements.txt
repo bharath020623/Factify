@@ -1,0 +1,12 @@
+streamlit>=1.32.0
+streamlit-option-menu>=0.3.12
+streamlit-shadcn-ui>=0.1.28
+plotly>=5.18.0
+pandas>=2.1.0
+nltk>=3.8.1
+google-genai>=1.0.0
+youtube-transcript-api>=0.6.1
+requests>=2.31.0
+duckduckgo-search>=6.0.0
+python-dotenv>=1.0.0
+bcrypt>=4.1.0
